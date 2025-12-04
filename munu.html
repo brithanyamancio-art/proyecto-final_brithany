@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Platillos | Precios</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body { background: #fefae0; font-family: Arial, sans-serif; }
+  .card { border-radius: 16px; padding: 10px; }
+</style>
+</head>
+<body>
+
+<div class="container mt-4">
+  <h1 class="text-center text-danger mb-4">🌽 Menú de Precios 🇲🇽</h1>
+
+  <!-- CARDS -->
+  <div class="row g-4 justify-content-center mb-4">
+    <div class="col-md-3">
+      <div class="card shadow text-center">
+        <h5 class="card-title">Guacamole</h5>
+        <button class="btn btn-success"> $50 MXN </button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card shadow text-center">
+        <h5 class="card-title">Mole</h5>
+        <button class="btn btn-dark">$120 MXN</button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card shadow text-center">
+        <h5 class="card-title">Enchiladas</h5>
+        <button class="btn btn-danger">$90 MXN</button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card shadow text-center">
+        <h5 class="card-title">Sopes</h5>
+        <button class="btn btn-warning">$35 MXN c/u</button>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card shadow text-center">
+        <h5 class="card-title">Esquite</h5>
+        <button class="btn btn-outline-danger">$45 MXN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABLA DE PRECIOS -->
+  <div class="table-responsive bg-white p-3 rounded shadow">
+    <table class="table text-center">
+      <thead class="table-danger">
+        <tr>
+          <th>Platillo</th>
+          <th>Precio</th>
+          <th>Región</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><button class="btn btn-success">Guacamole</button></td>
+          <td>$50 MXN</td>
+          <td>Centro y Sur</td>
+        </tr>
+        <tr>
+          <td><button class="btn btn-dark">Mole poblano</button></td>
+          <td>$120 MXN</td>
+          <td>Puebla</td>
+        </tr>
+        <tr>
+          <td><button class="btn btn-danger">Enchiladas</button></td>
+          <td>$90 MXN</td>
+          <td>Nacional</td>
+        </tr>
+        <tr>
+          <td><button class="btn btn-warning">Sopes</button></td>
+          <td>$35 MXN c/u</td>
+          <td>Centro/Sur</td>
+        </tr>
+        <tr>
+          <td><button class="btn btn-outline-danger">Esquites</button></td>
+          <td>$45 MXN</td>
+          <td>Centro de México</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

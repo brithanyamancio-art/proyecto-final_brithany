@@ -1,0 +1,39 @@
+<hml>
+<head>
+<body>
+<h1>Mis peliculas favoritas</h1>
+<table borde="1">
+<tr>
+<td>Nombre
+<td>Clasificación
+<td>Imagenes
+</tr>
+<tr>
+<td>Los Minions
+<td>Caricatura
+<td><img src="Los Minions.JPG" Width="200" height="300">
+</tr>
+<tr>
+<td>Aladdin
+<td>Live action
+<td><img src:"Aladdin.JPG" Width="200" height="300">
+</tr>
+<tr>
+<td>Cenicienta
+<td>Live action
+<td><img src:"Cenicienta.JPG" Width="200" height="300">
+</tr>
+<tr>
+<td>La Bella Y La Bestia
+<td>Live action
+<td><img src:"La Bella Y La Bestia.JPG" Width="200" height="300">
+</tr>
+<tr>
+<td>El Conjuro 4
+<td>Terror
+<td><img src:"El Conjuro 4. JPEG" Width="200" height="300">
+</tr>
+<tr>
+
+
+
